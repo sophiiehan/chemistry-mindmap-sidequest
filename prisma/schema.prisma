@@ -1,0 +1,58 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Element {
+  id             Int     @id
+  symbol         String  @unique
+  name           String
+  atomicNumber   Int     @unique
+  atomicMass     String
+  category       String
+  group          Int?
+  period         Int
+  electronConfig String
+  boilingPoint   String?
+  meltingPoint   String?
+  density        String?
+  discoveredBy   String?
+  discoveryYear  String?
+  commonUses     String
+  funFactSeed    String
+
+  userData    UserElementData?
+  facts       Fact[]
+  connectionsA Connection[] @relation("ConnectionA")
+  connectionsB Connection[] @relation("ConnectionB")
+}
+
+model UserElementData {
+  id        Int     @id @default(autoincrement())
+  elementId Int     @unique
+  notes     String  @default("")
+  element   Element @relation(fields: [elementId], references: [id])
+}
+
+model Fact {
+  id        Int      @id @default(autoincrement())
+  elementId Int
+  body      String
+  source    String   @default("")
+  createdAt DateTime @default(now())
+  element   Element  @relation(fields: [elementId], references: [id])
+}
+
+model Connection {
+  id         Int      @id @default(autoincrement())
+  elementAId Int
+  elementBId Int
+  label      String
+  createdAt  DateTime @default(now())
+  elementA   Element  @relation("ConnectionA", fields: [elementAId], references: [id])
+  elementB   Element  @relation("ConnectionB", fields: [elementBId], references: [id])
+}

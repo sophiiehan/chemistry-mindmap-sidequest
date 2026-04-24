@@ -1,0 +1,1064 @@
+[
+  {
+    "id": 1, "symbol": "H", "name": "Hydrogen", "atomicNumber": 1, "atomicMass": "1.008",
+    "category": "nonmetal", "group": 1, "period": 1,
+    "electronConfig": "1s¹",
+    "boilingPoint": "-252.88°C", "meltingPoint": "-259.16°C", "density": "0.0000899 g/cm³",
+    "discoveredBy": "Henry Cavendish", "discoveryYear": "1766",
+    "commonUses": "[\"Rocket fuel\", \"Ammonia production\", \"Petroleum refining\", \"Fuel cells\"]",
+    "funFactSeed": "Hydrogen is the most abundant element in the universe, making up about 75% of all normal matter by mass. The sun is essentially a giant ball of hydrogen fusing into helium."
+  },
+  {
+    "id": 2, "symbol": "He", "name": "Helium", "atomicNumber": 2, "atomicMass": "4.003",
+    "category": "noble-gas", "group": 18, "period": 1,
+    "electronConfig": "1s²",
+    "boilingPoint": "-268.93°C", "meltingPoint": "-272.20°C", "density": "0.0001785 g/cm³",
+    "discoveredBy": "Pierre Janssen / Norman Lockyer", "discoveryYear": "1868",
+    "commonUses": "[\"Balloons & blimps\", \"MRI cooling\", \"Welding shielding gas\", \"Deep-sea diving mixtures\"]",
+    "funFactSeed": "Helium was discovered in the sun before it was found on Earth — its name comes from Helios, the Greek sun god. It's also the only element that cannot be solidified at atmospheric pressure."
+  },
+  {
+    "id": 3, "symbol": "Li", "name": "Lithium", "atomicNumber": 3, "atomicMass": "6.941",
+    "category": "alkali-metal", "group": 1, "period": 2,
+    "electronConfig": "[He] 2s¹",
+    "boilingPoint": "1342°C", "meltingPoint": "180.54°C", "density": "0.534 g/cm³",
+    "discoveredBy": "Johan August Arfwedson", "discoveryYear": "1817",
+    "commonUses": "[\"Lithium-ion batteries\", \"Bipolar disorder treatment\", \"Ceramics & glass\", \"Lubricating greases\"]",
+    "funFactSeed": "Lithium is so light it can float on water — and then react violently with it. It's the lightest metal and the lightest solid element at room temperature."
+  },
+  {
+    "id": 4, "symbol": "Be", "name": "Beryllium", "atomicNumber": 4, "atomicMass": "9.012",
+    "category": "alkaline-earth-metal", "group": 2, "period": 2,
+    "electronConfig": "[He] 2s²",
+    "boilingPoint": "2469°C", "meltingPoint": "1287°C", "density": "1.85 g/cm³",
+    "discoveredBy": "Louis-Nicolas Vauquelin", "discoveryYear": "1798",
+    "commonUses": "[\"Aerospace alloys\", \"X-ray windows\", \"Nuclear reactors\", \"Electronic components\"]",
+    "funFactSeed": "Beryllium is remarkably stiff — six times stiffer than steel by weight. It's also nearly transparent to X-rays, making it the material of choice for X-ray tube windows."
+  },
+  {
+    "id": 5, "symbol": "B", "name": "Boron", "atomicNumber": 5, "atomicMass": "10.81",
+    "category": "metalloid", "group": 13, "period": 2,
+    "electronConfig": "[He] 2s² 2p¹",
+    "boilingPoint": "2550°C", "meltingPoint": "2077°C", "density": "2.34 g/cm³",
+    "discoveredBy": "Joseph Louis Gay-Lussac & Louis Jacques Thénard", "discoveryYear": "1808",
+    "commonUses": "[\"Borosilicate glass (Pyrex)\", \"Detergents (borax)\", \"Semiconductors\", \"Nuclear control rods\"]",
+    "funFactSeed": "Boron is the secret behind Pyrex's heat resistance. Its compounds also make up borax, a household cleaner used for thousands of years — ancient Egyptians used it in mummification."
+  },
+  {
+    "id": 6, "symbol": "C", "name": "Carbon", "atomicNumber": 6, "atomicMass": "12.011",
+    "category": "nonmetal", "group": 14, "period": 2,
+    "electronConfig": "[He] 2s² 2p²",
+    "boilingPoint": "3642°C", "meltingPoint": "3527°C", "density": "2.267 g/cm³",
+    "discoveredBy": "Ancient times", "discoveryYear": "Prehistoric",
+    "commonUses": "[\"Steel production\", \"Diamonds & graphite\", \"Carbon fiber\", \"Organic chemistry\"]",
+    "funFactSeed": "Carbon's unique ability to form four bonds simultaneously lets it build the staggering diversity of organic molecules — over 10 million known carbon compounds exist, more than all other elements combined."
+  },
+  {
+    "id": 7, "symbol": "N", "name": "Nitrogen", "atomicNumber": 7, "atomicMass": "14.007",
+    "category": "nonmetal", "group": 15, "period": 2,
+    "electronConfig": "[He] 2s² 2p³",
+    "boilingPoint": "-195.79°C", "meltingPoint": "-210.01°C", "density": "0.0012506 g/cm³",
+    "discoveredBy": "Daniel Rutherford", "discoveryYear": "1772",
+    "commonUses": "[\"Fertilizers (ammonia)\", \"Food packaging (inert atmosphere)\", \"Cryogenics\", \"Explosives\"]",
+    "funFactSeed": "The air you're breathing is 78% nitrogen, yet it's mostly inert because the N≡N triple bond is one of the strongest bonds in chemistry. Breaking it to make fertilizer (the Haber process) consumes ~2% of global energy."
+  },
+  {
+    "id": 8, "symbol": "O", "name": "Oxygen", "atomicNumber": 8, "atomicMass": "15.999",
+    "category": "nonmetal", "group": 16, "period": 2,
+    "electronConfig": "[He] 2s² 2p⁴",
+    "boilingPoint": "-182.96°C", "meltingPoint": "-218.79°C", "density": "0.001429 g/cm³",
+    "discoveredBy": "Carl Wilhelm Scheele / Joseph Priestley", "discoveryYear": "1771",
+    "commonUses": "[\"Respiration\", \"Steel manufacturing\", \"Rocket oxidizer\", \"Medical oxygen therapy\"]",
+    "funFactSeed": "Oxygen is the third most abundant element in the universe and makes up 21% of Earth's atmosphere — but for most of Earth's history there was almost none of it. The Great Oxidation Event ~2.4 billion years ago was a mass extinction caused by oxygen-producing cyanobacteria."
+  },
+  {
+    "id": 9, "symbol": "F", "name": "Fluorine", "atomicNumber": 9, "atomicMass": "18.998",
+    "category": "halogen", "group": 17, "period": 2,
+    "electronConfig": "[He] 2s² 2p⁵",
+    "boilingPoint": "-188.11°C", "meltingPoint": "-219.67°C", "density": "0.001696 g/cm³",
+    "discoveredBy": "Henri Moissan", "discoveryYear": "1886",
+    "commonUses": "[\"Toothpaste (fluoride)\", \"Teflon (PTFE)\", \"Refrigerants\", \"Uranium enrichment (UF₆)\"]",
+    "funFactSeed": "Fluorine is the most electronegative and most reactive element on the periodic table. It can react with nearly every element, including some noble gases. Even storing it was so dangerous it killed or injured many early chemists."
+  },
+  {
+    "id": 10, "symbol": "Ne", "name": "Neon", "atomicNumber": 10, "atomicMass": "20.180",
+    "category": "noble-gas", "group": 18, "period": 2,
+    "electronConfig": "[He] 2s² 2p⁶",
+    "boilingPoint": "-246.08°C", "meltingPoint": "-248.59°C", "density": "0.0009002 g/cm³",
+    "discoveredBy": "William Ramsay & Morris Travers", "discoveryYear": "1898",
+    "commonUses": "[\"Neon signs\", \"High-voltage indicators\", \"Cryogenic refrigerant\", \"Lasers\"]",
+    "funFactSeed": "Neon signs don't actually always contain neon — only the red-orange ones do. Other colors use argon, mercury vapor, or phosphor coatings. Pure neon gas glows that distinctive orange-red when electrically excited."
+  },
+  {
+    "id": 11, "symbol": "Na", "name": "Sodium", "atomicNumber": 11, "atomicMass": "22.990",
+    "category": "alkali-metal", "group": 1, "period": 3,
+    "electronConfig": "[Ne] 3s¹",
+    "boilingPoint": "882.9°C", "meltingPoint": "97.79°C", "density": "0.968 g/cm³",
+    "discoveredBy": "Humphry Davy", "discoveryYear": "1807",
+    "commonUses": "[\"Table salt (NaCl)\", \"Street lighting\", \"Soap making\", \"Chemical synthesis\"]",
+    "funFactSeed": "Sodium explodes on contact with water, yet combined with chlorine (a toxic gas) it becomes table salt — one of the most essential compounds for human life. This dramatic contrast perfectly illustrates why compounds have entirely different properties from their constituent elements."
+  },
+  {
+    "id": 12, "symbol": "Mg", "name": "Magnesium", "atomicNumber": 12, "atomicMass": "24.305",
+    "category": "alkaline-earth-metal", "group": 2, "period": 3,
+    "electronConfig": "[Ne] 3s²",
+    "boilingPoint": "1091°C", "meltingPoint": "650°C", "density": "1.738 g/cm³",
+    "discoveredBy": "Joseph Black", "discoveryYear": "1755",
+    "commonUses": "[\"Lightweight alloys\", \"Flares & fireworks\", \"Antacids (Milk of Magnesia)\", \"Chlorophyll in plants\"]",
+    "funFactSeed": "Magnesium is at the heart of every chlorophyll molecule, sitting at the center of the porphyrin ring that captures sunlight. Every green plant on Earth depends on magnesium to photosynthesize."
+  },
+  {
+    "id": 13, "symbol": "Al", "name": "Aluminium", "atomicNumber": 13, "atomicMass": "26.982",
+    "category": "post-transition-metal", "group": 13, "period": 3,
+    "electronConfig": "[Ne] 3s² 3p¹",
+    "boilingPoint": "2519°C", "meltingPoint": "660.32°C", "density": "2.70 g/cm³",
+    "discoveredBy": "Hans Christian Ørsted", "discoveryYear": "1825",
+    "commonUses": "[\"Aircraft & automotive parts\", \"Packaging & cans\", \"Electrical wiring\", \"Construction\"]",
+    "funFactSeed": "In the 19th century, aluminium was more valuable than gold — the Washington Monument was capped with it as a symbol of wealth. Electrolytic refining made it cheap enough that we now wrap sandwiches in it."
+  },
+  {
+    "id": 14, "symbol": "Si", "name": "Silicon", "atomicNumber": 14, "atomicMass": "28.085",
+    "category": "metalloid", "group": 14, "period": 3,
+    "electronConfig": "[Ne] 3s² 3p²",
+    "boilingPoint": "3265°C", "meltingPoint": "1414°C", "density": "2.329 g/cm³",
+    "discoveredBy": "Jöns Jacob Berzelius", "discoveryYear": "1824",
+    "commonUses": "[\"Semiconductors & microchips\", \"Solar panels\", \"Glass & ceramics\", \"Concrete\"]",
+    "funFactSeed": "Silicon is the second most abundant element in Earth's crust (after oxygen) and the backbone of modern computing. A single modern CPU contains billions of silicon transistors smaller than a virus."
+  },
+  {
+    "id": 15, "symbol": "P", "name": "Phosphorus", "atomicNumber": 15, "atomicMass": "30.974",
+    "category": "nonmetal", "group": 15, "period": 3,
+    "electronConfig": "[Ne] 3s² 3p³",
+    "boilingPoint": "280.5°C", "meltingPoint": "44.15°C", "density": "1.823 g/cm³",
+    "discoveredBy": "Hennig Brand", "discoveryYear": "1669",
+    "commonUses": "[\"Fertilizers\", \"Matches\", \"Detergents\", \"DNA & ATP backbone\"]",
+    "funFactSeed": "Phosphorus was the first element discovered by a named person — Hennig Brand in 1669, who found it by evaporating huge amounts of urine. Its name means 'light bearer' in Greek because white phosphorus glows in the dark."
+  },
+  {
+    "id": 16, "symbol": "S", "name": "Sulfur", "atomicNumber": 16, "atomicMass": "32.06",
+    "category": "nonmetal", "group": 16, "period": 3,
+    "electronConfig": "[Ne] 3s² 3p⁴",
+    "boilingPoint": "444.72°C", "meltingPoint": "115.21°C", "density": "2.07 g/cm³",
+    "discoveredBy": "Ancient times", "discoveryYear": "Prehistoric",
+    "commonUses": "[\"Sulfuric acid production\", \"Vulcanizing rubber\", \"Fungicide\", \"Pharmaceuticals\"]",
+    "funFactSeed": "Sulfur has been known since antiquity as 'brimstone.' Sulfuric acid is the world's most-produced industrial chemical — about 250 million tonnes per year — used in everything from fertilizers to car batteries."
+  },
+  {
+    "id": 17, "symbol": "Cl", "name": "Chlorine", "atomicNumber": 17, "atomicMass": "35.45",
+    "category": "halogen", "group": 17, "period": 3,
+    "electronConfig": "[Ne] 3s² 3p⁵",
+    "boilingPoint": "-34.04°C", "meltingPoint": "-101.5°C", "density": "0.003214 g/cm³",
+    "discoveredBy": "Carl Wilhelm Scheele", "discoveryYear": "1774",
+    "commonUses": "[\"Water disinfection\", \"PVC production\", \"Bleach\", \"Pharmaceuticals\"]",
+    "funFactSeed": "Chlorine was the first chemical weapon used in large scale warfare (WWI, 1915). Yet it's also what keeps swimming pools safe. Its characteristic sharp smell is detectable by humans at just 0.5 parts per million."
+  },
+  {
+    "id": 18, "symbol": "Ar", "name": "Argon", "atomicNumber": 18, "atomicMass": "39.948",
+    "category": "noble-gas", "group": 18, "period": 3,
+    "electronConfig": "[Ne] 3s² 3p⁶",
+    "boilingPoint": "-185.85°C", "meltingPoint": "-189.35°C", "density": "0.001784 g/cm³",
+    "discoveredBy": "Lord Rayleigh & William Ramsay", "discoveryYear": "1894",
+    "commonUses": "[\"Welding shielding gas\", \"Incandescent light bulbs\", \"Insulating windows\", \"Semiconductor manufacturing\"]",
+    "funFactSeed": "Argon makes up about 0.93% of Earth's atmosphere — nearly 1% of every breath you take is argon. It's the third most abundant atmospheric gas and completely inert, a perfect blanket for sensitive welding and manufacturing."
+  },
+  {
+    "id": 19, "symbol": "K", "name": "Potassium", "atomicNumber": 19, "atomicMass": "39.098",
+    "category": "alkali-metal", "group": 1, "period": 4,
+    "electronConfig": "[Ar] 4s¹",
+    "boilingPoint": "759°C", "meltingPoint": "63.5°C", "density": "0.856 g/cm³",
+    "discoveredBy": "Humphry Davy", "discoveryYear": "1807",
+    "commonUses": "[\"Fertilizers\", \"Gunpowder (KNO₃)\", \"Food additive (salt substitute)\", \"Soap making\"]",
+    "funFactSeed": "Potassium's symbol K comes from 'kalium,' its Latin/Arabic name. It's essential for nerve and muscle function — your heart can't beat without it. Bananas are famous for containing it, though potatoes and avocados actually have more."
+  },
+  {
+    "id": 20, "symbol": "Ca", "name": "Calcium", "atomicNumber": 20, "atomicMass": "40.078",
+    "category": "alkaline-earth-metal", "group": 2, "period": 4,
+    "electronConfig": "[Ar] 4s²",
+    "boilingPoint": "1484°C", "meltingPoint": "842°C", "density": "1.54 g/cm³",
+    "discoveredBy": "Humphry Davy", "discoveryYear": "1808",
+    "commonUses": "[\"Bone & teeth\", \"Cement & concrete\", \"Dairy nutrition\", \"Steel making\"]",
+    "funFactSeed": "Calcium is the fifth most abundant element in Earth's crust and the most abundant metal in the human body. About 99% of your body's calcium is in your bones and teeth, but the 1% in your blood is so critical that your body will dissolve bone to maintain it."
+  },
+  {
+    "id": 21, "symbol": "Sc", "name": "Scandium", "atomicNumber": 21, "atomicMass": "44.956",
+    "category": "transition-metal", "group": 3, "period": 4,
+    "electronConfig": "[Ar] 3d¹ 4s²",
+    "boilingPoint": "2836°C", "meltingPoint": "1541°C", "density": "2.985 g/cm³",
+    "discoveredBy": "Lars Fredrik Nilson", "discoveryYear": "1879",
+    "commonUses": "[\"Aerospace alloys (Al-Sc)\", \"Sports equipment\", \"Mercury vapor lamps\", \"Fuel cells\"]",
+    "funFactSeed": "Scandium was predicted by Mendeleev before it was discovered — he called it 'eka-boron.' When Nilson found it in 1879, its properties matched Mendeleev's predictions almost exactly, a triumph for the periodic table."
+  },
+  {
+    "id": 22, "symbol": "Ti", "name": "Titanium", "atomicNumber": 22, "atomicMass": "47.867",
+    "category": "transition-metal", "group": 4, "period": 4,
+    "electronConfig": "[Ar] 3d² 4s²",
+    "boilingPoint": "3287°C", "meltingPoint": "1668°C", "density": "4.506 g/cm³",
+    "discoveredBy": "William Gregor", "discoveryYear": "1791",
+    "commonUses": "[\"Aircraft & spacecraft\", \"Medical implants\", \"White paint pigment (TiO₂)\", \"Jewelry\"]",
+    "funFactSeed": "Titanium is as strong as steel but 45% lighter. It's also completely biocompatible — your body won't reject it — making it ideal for surgical implants. Titanium dioxide (TiO₂) is what makes white paint, sunscreen, and paper actually white."
+  },
+  {
+    "id": 23, "symbol": "V", "name": "Vanadium", "atomicNumber": 23, "atomicMass": "50.942",
+    "category": "transition-metal", "group": 5, "period": 4,
+    "electronConfig": "[Ar] 3d³ 4s²",
+    "boilingPoint": "3407°C", "meltingPoint": "1910°C", "density": "6.11 g/cm³",
+    "discoveredBy": "Andrés Manuel del Río / Nils Gabriel Sefström", "discoveryYear": "1801",
+    "commonUses": "[\"Steel alloys\", \"Vanadium redox batteries\", \"Aerospace titanium alloys\", \"Catalysts\"]",
+    "funFactSeed": "Vanadium was named after Vanadis, the Norse goddess of beauty, because of its colorful compounds. It can exist in 5 different oxidation states, each a different color — a rainbow metal."
+  },
+  {
+    "id": 24, "symbol": "Cr", "name": "Chromium", "atomicNumber": 24, "atomicMass": "51.996",
+    "category": "transition-metal", "group": 6, "period": 4,
+    "electronConfig": "[Ar] 3d⁵ 4s¹",
+    "boilingPoint": "2671°C", "meltingPoint": "1907°C", "density": "7.19 g/cm³",
+    "discoveredBy": "Louis Nicolas Vauquelin", "discoveryYear": "1798",
+    "commonUses": "[\"Stainless steel\", \"Chrome plating\", \"Pigments\", \"Leather tanning\"]",
+    "funFactSeed": "Chromium gives rubies their red color and emeralds their green — the same element, different crystal environments. Its name comes from the Greek word for color (chroma) because its compounds span nearly every hue."
+  },
+  {
+    "id": 25, "symbol": "Mn", "name": "Manganese", "atomicNumber": 25, "atomicMass": "54.938",
+    "category": "transition-metal", "group": 7, "period": 4,
+    "electronConfig": "[Ar] 3d⁵ 4s²",
+    "boilingPoint": "2061°C", "meltingPoint": "1246°C", "density": "7.47 g/cm³",
+    "discoveredBy": "Johan Gottlieb Gahn", "discoveryYear": "1774",
+    "commonUses": "[\"Steel alloys\", \"Dry cell batteries\", \"Fertilizers\", \"Water purification\"]",
+    "funFactSeed": "Manganese is essential for photosynthesis — the oxygen-evolving complex that splits water in plants relies on a cluster of four manganese atoms. Without it, no plant could release oxygen from water."
+  },
+  {
+    "id": 26, "symbol": "Fe", "name": "Iron", "atomicNumber": 26, "atomicMass": "55.845",
+    "category": "transition-metal", "group": 8, "period": 4,
+    "electronConfig": "[Ar] 3d⁶ 4s²",
+    "boilingPoint": "2861°C", "meltingPoint": "1538°C", "density": "7.874 g/cm³",
+    "discoveredBy": "Ancient times", "discoveryYear": "Prehistoric",
+    "commonUses": "[\"Steel production\", \"Construction\", \"Hemoglobin in blood\", \"Magnets\"]",
+    "funFactSeed": "Iron is the most abundant element on Earth by mass (the core is mostly iron) and at the end of stellar nucleosynthesis — stars cannot fuse elements heavier than iron without consuming energy, so iron is where fusion stops."
+  },
+  {
+    "id": 27, "symbol": "Co", "name": "Cobalt", "atomicNumber": 27, "atomicMass": "58.933",
+    "category": "transition-metal", "group": 9, "period": 4,
+    "electronConfig": "[Ar] 3d⁷ 4s²",
+    "boilingPoint": "2927°C", "meltingPoint": "1495°C", "density": "8.90 g/cm³",
+    "discoveredBy": "Georg Brandt", "discoveryYear": "1735",
+    "commonUses": "[\"Lithium-ion battery cathodes\", \"Blue pigments\", \"Superalloys (jet engines)\", \"Vitamin B12\"]",
+    "funFactSeed": "Cobalt blue has colored glass and ceramics since ancient Egypt. But today cobalt is critical for electric vehicle batteries — 'cobalt blue' has taken on a whole new meaning in the green energy transition."
+  },
+  {
+    "id": 28, "symbol": "Ni", "name": "Nickel", "atomicNumber": 28, "atomicMass": "58.693",
+    "category": "transition-metal", "group": 10, "period": 4,
+    "electronConfig": "[Ar] 3d⁸ 4s²",
+    "boilingPoint": "2913°C", "meltingPoint": "1455°C", "density": "8.908 g/cm³",
+    "discoveredBy": "Axel Fredrik Cronstedt", "discoveryYear": "1751",
+    "commonUses": "[\"Stainless steel\", \"Coins\", \"Rechargeable batteries\", \"Electroplating\"]",
+    "funFactSeed": "The US nickel coin is actually 75% copper. Real nickel is named from the German 'Kupfernickel' (devil's copper) because miners cursed it — it looked like copper ore but yielded none. A demon in the mine."
+  },
+  {
+    "id": 29, "symbol": "Cu", "name": "Copper", "atomicNumber": 29, "atomicMass": "63.546",
+    "category": "transition-metal", "group": 11, "period": 4,
+    "electronConfig": "[Ar] 3d¹⁰ 4s¹",
+    "boilingPoint": "2562°C", "meltingPoint": "1084.62°C", "density": "8.96 g/cm³",
+    "discoveredBy": "Ancient times", "discoveryYear": "Prehistoric",
+    "commonUses": "[\"Electrical wiring\", \"Plumbing pipes\", \"Coins\", \"Antimicrobial surfaces\"]",
+    "funFactSeed": "Copper was humanity's first metal, used for over 10,000 years. It's naturally antimicrobial — bacteria die within hours on copper surfaces. Hospitals are starting to replace steel door handles with copper ones to reduce infections."
+  },
+  {
+    "id": 30, "symbol": "Zn", "name": "Zinc", "atomicNumber": 30, "atomicMass": "65.38",
+    "category": "transition-metal", "group": 12, "period": 4,
+    "electronConfig": "[Ar] 3d¹⁰ 4s²",
+    "boilingPoint": "907°C", "meltingPoint": "419.53°C", "density": "7.134 g/cm³",
+    "discoveredBy": "Andreas Sigismund Marggraf", "discoveryYear": "1746",
+    "commonUses": "[\"Galvanizing steel\", \"Die casting\", \"Sunscreen (ZnO)\", \"Nutritional supplement\"]",
+    "funFactSeed": "Zinc is essential for over 300 enzymes in the human body. It's the second most abundant trace metal in humans after iron. Zinc deficiency affects ~2 billion people worldwide and impairs immune function, wound healing, and even smell."
+  },
+  {
+    "id": 31, "symbol": "Ga", "name": "Gallium", "atomicNumber": 31, "atomicMass": "69.723",
+    "category": "post-transition-metal", "group": 13, "period": 4,
+    "electronConfig": "[Ar] 3d¹⁰ 4s² 4p¹",
+    "boilingPoint": "2204°C", "meltingPoint": "29.76°C", "density": "5.91 g/cm³",
+    "discoveredBy": "Paul Emile Lecoq de Boisbaudran", "discoveryYear": "1875",
+    "commonUses": "[\"LEDs & laser diodes\", \"Semiconductors (GaAs)\", \"Solar cells\", \"Thermometers\"]",
+    "funFactSeed": "Gallium melts in your hand — its melting point is 29.76°C, just below body temperature. It's liquid metal at room temperature on a warm day. It also 'wets' glass like mercury but is non-toxic."
+  },
+  {
+    "id": 32, "symbol": "Ge", "name": "Germanium", "atomicNumber": 32, "atomicMass": "72.630",
+    "category": "metalloid", "group": 14, "period": 4,
+    "electronConfig": "[Ar] 3d¹⁰ 4s² 4p²",
+    "boilingPoint": "2833°C", "meltingPoint": "938.25°C", "density": "5.323 g/cm³",
+    "discoveredBy": "Clemens Winkler", "discoveryYear": "1886",
+    "commonUses": "[\"Fiber optic cables\", \"Infrared optics\", \"Semiconductors\", \"Solar cells\"]",
+    "funFactSeed": "Mendeleev predicted germanium's existence in 1871, calling it 'eka-silicon,' and accurately forecast its atomic weight, density, and properties. When it was discovered 15 years later, it was a landmark validation of the periodic table's predictive power."
+  },
+  {
+    "id": 33, "symbol": "As", "name": "Arsenic", "atomicNumber": 33, "atomicMass": "74.922",
+    "category": "metalloid", "group": 15, "period": 4,
+    "electronConfig": "[Ar] 3d¹⁰ 4s² 4p³",
+    "boilingPoint": "887°C (sublimes)", "meltingPoint": "817°C (at 28 atm)", "density": "5.727 g/cm³",
+    "discoveredBy": "Albertus Magnus", "discoveryYear": "1250",
+    "commonUses": "[\"Wood preservative (CCA)\", \"Semiconductors (GaAs)\", \"Pesticides\", \"Paints (historical)\"]",
+    "funFactSeed": "Arsenic was the poison of choice for Renaissance-era murderers — undetectable at the time. Its compounds smell like garlic, and Napoleon may have been slowly poisoned by arsenic-laced green wallpaper in his damp St. Helena exile."
+  },
+  {
+    "id": 34, "symbol": "Se", "name": "Selenium", "atomicNumber": 34, "atomicMass": "78.971",
+    "category": "nonmetal", "group": 16, "period": 4,
+    "electronConfig": "[Ar] 3d¹⁰ 4s² 4p⁴",
+    "boilingPoint": "685°C", "meltingPoint": "220.8°C", "density": "4.81 g/cm³",
+    "discoveredBy": "Jöns Jacob Berzelius", "discoveryYear": "1817",
+    "commonUses": "[\"Photocopiers (photoconductor)\", \"Glass decolorizer\", \"Solar cells\", \"Dietary supplement\"]",
+    "funFactSeed": "Selenium conducts electricity only when light hits it — a property called photoconductivity. This made it the basis for the first photocopiers and solar cells. Its name comes from Selene, the Greek moon goddess."
+  },
+  {
+    "id": 35, "symbol": "Br", "name": "Bromine", "atomicNumber": 35, "atomicMass": "79.904",
+    "category": "halogen", "group": 17, "period": 4,
+    "electronConfig": "[Ar] 3d¹⁰ 4s² 4p⁵",
+    "boilingPoint": "58.8°C", "meltingPoint": "-7.2°C", "density": "3.122 g/cm³",
+    "discoveredBy": "Antoine Jérôme Balard & Carl Jacob Löwig", "discoveryYear": "1825",
+    "commonUses": "[\"Flame retardants\", \"Water treatment\", \"Pharmaceuticals\", \"Photography (AgBr)\"]",
+    "funFactSeed": "Bromine is one of only two elements that are liquid at room temperature (the other is mercury). Its name comes from the Greek word 'bromos' meaning stench — it has an intensely unpleasant smell. Ancient Phoenicians extracted purple dye (Tyrian purple) from a bromine compound in sea snails."
+  },
+  {
+    "id": 36, "symbol": "Kr", "name": "Krypton", "atomicNumber": 36, "atomicMass": "83.798",
+    "category": "noble-gas", "group": 18, "period": 4,
+    "electronConfig": "[Ar] 3d¹⁰ 4s² 4p⁶",
+    "boilingPoint": "-153.22°C", "meltingPoint": "-157.36°C", "density": "0.003733 g/cm³",
+    "discoveredBy": "William Ramsay & Morris Travers", "discoveryYear": "1898",
+    "commonUses": "[\"High-performance light bulbs\", \"Lasers\", \"Flash photography\", \"Window insulation\"]",
+    "funFactSeed": "From 1960 to 1983, the international definition of the meter was the wavelength of krypton-86's orange-red light — 1,650,763.73 wavelengths. That's how precisely we can measure a noble gas emission line."
+  },
+  {
+    "id": 37, "symbol": "Rb", "name": "Rubidium", "atomicNumber": 37, "atomicMass": "85.468",
+    "category": "alkali-metal", "group": 1, "period": 5,
+    "electronConfig": "[Kr] 5s¹",
+    "boilingPoint": "688°C", "meltingPoint": "39.31°C", "density": "1.532 g/cm³",
+    "discoveredBy": "Robert Bunsen & Gustav Kirchhoff", "discoveryYear": "1861",
+    "commonUses": "[\"Atomic clocks\", \"Bose-Einstein condensate research\", \"Fireworks (purple)\", \"Photocells\"]",
+    "funFactSeed": "Rubidium was discovered using spectroscopy — its bright red spectral lines gave it its name (Latin: rubidus = deep red). It's used in atomic clocks accurate to within 1 second per 300 years."
+  },
+  {
+    "id": 38, "symbol": "Sr", "name": "Strontium", "atomicNumber": 38, "atomicMass": "87.62",
+    "category": "alkaline-earth-metal", "group": 2, "period": 5,
+    "electronConfig": "[Kr] 5s²",
+    "boilingPoint": "1382°C", "meltingPoint": "777°C", "density": "2.64 g/cm³",
+    "discoveredBy": "Adair Crawford", "discoveryYear": "1790",
+    "commonUses": "[\"Fireworks & flares (red color)\", \"Ferrite magnets\", \"Toothpaste for sensitive teeth\", \"Radioactive tracer (Sr-90)\"]",
+    "funFactSeed": "Strontium produces the brilliant crimson red in fireworks and emergency flares. Strontium-90, a nuclear fission product, was a major concern in Cold War fallout because it mimics calcium and concentrates in bones."
+  },
+  {
+    "id": 39, "symbol": "Y", "name": "Yttrium", "atomicNumber": 39, "atomicMass": "88.906",
+    "category": "transition-metal", "group": 3, "period": 5,
+    "electronConfig": "[Kr] 4d¹ 5s²",
+    "boilingPoint": "3345°C", "meltingPoint": "1526°C", "density": "4.472 g/cm³",
+    "discoveredBy": "Johan Gadolin", "discoveryYear": "1794",
+    "commonUses": "[\"Phosphors in LED lights & TV screens\", \"Yttrium-aluminum garnet (YAG) lasers\", \"Cancer treatment (Y-90)\", \"Superconductors\"]",
+    "funFactSeed": "Yttrium is named after Ytterby, a village in Sweden, which also lent its name to erbium, terbium, and ytterbium. One mine, four elements — a record for any single location on Earth."
+  },
+  {
+    "id": 40, "symbol": "Zr", "name": "Zirconium", "atomicNumber": 40, "atomicMass": "91.224",
+    "category": "transition-metal", "group": 4, "period": 5,
+    "electronConfig": "[Kr] 4d² 5s²",
+    "boilingPoint": "4409°C", "meltingPoint": "1855°C", "density": "6.52 g/cm³",
+    "discoveredBy": "Martin Heinrich Klaproth", "discoveryYear": "1789",
+    "commonUses": "[\"Nuclear reactor cladding\", \"Cubic zirconia (gemstone)\", \"Ceramic glazes\", \"Refractory materials\"]",
+    "funFactSeed": "Zirconium is almost invisible to neutrons, making it ideal for nuclear reactor fuel rod cladding. It's also the source of cubic zirconia — the synthetic diamond simulant — though pure zirconium looks nothing like a gemstone."
+  },
+  {
+    "id": 41, "symbol": "Nb", "name": "Niobium", "atomicNumber": 41, "atomicMass": "92.906",
+    "category": "transition-metal", "group": 5, "period": 5,
+    "electronConfig": "[Kr] 4d⁴ 5s¹",
+    "boilingPoint": "4744°C", "meltingPoint": "2477°C", "density": "8.57 g/cm³",
+    "discoveredBy": "Charles Hatchett", "discoveryYear": "1801",
+    "commonUses": "[\"High-strength steel alloys\", \"Superconducting magnets (MRI/LHC)\", \"Jet engine components\", \"Jewelry alloys\"]",
+    "funFactSeed": "Niobium is a key component of the superconducting magnets in MRI machines and particle accelerators like the LHC. At very low temperatures, niobium-titanium alloy has zero electrical resistance, allowing magnets of extraordinary strength."
+  },
+  {
+    "id": 42, "symbol": "Mo", "name": "Molybdenum", "atomicNumber": 42, "atomicMass": "95.96",
+    "category": "transition-metal", "group": 6, "period": 5,
+    "electronConfig": "[Kr] 4d⁵ 5s¹",
+    "boilingPoint": "4639°C", "meltingPoint": "2623°C", "density": "10.28 g/cm³",
+    "discoveredBy": "Carl Wilhelm Scheele", "discoveryYear": "1778",
+    "commonUses": "[\"High-strength steel alloys\", \"Lubricants (MoS₂)\", \"Catalysts in petroleum refining\", \"Biological enzyme cofactor\"]",
+    "funFactSeed": "Molybdenum is essential for life — it's a cofactor in nitrogenase, the enzyme bacteria use to 'fix' nitrogen from the atmosphere into ammonia. Without molybdenum, the entire nitrogen cycle (and most of agriculture) would break down."
+  },
+  {
+    "id": 43, "symbol": "Tc", "name": "Technetium", "atomicNumber": 43, "atomicMass": "(97)",
+    "category": "transition-metal", "group": 7, "period": 5,
+    "electronConfig": "[Kr] 4d⁵ 5s²",
+    "boilingPoint": "4265°C", "meltingPoint": "2157°C", "density": "11.5 g/cm³",
+    "discoveredBy": "Carlo Perrier & Emilio Segrè", "discoveryYear": "1937",
+    "commonUses": "[\"Nuclear medicine imaging (Tc-99m)\", \"Corrosion inhibitor (research)\"]",
+    "funFactSeed": "Technetium was the first element to be artificially created — its name literally means 'artificial' in Greek. It has no stable isotopes, which is why it barely exists in nature. Technetium-99m is the most widely used medical radioisotope: it's injected into patients to image organs and tumors with gamma ray cameras."
+  },
+  {
+    "id": 44, "symbol": "Ru", "name": "Ruthenium", "atomicNumber": 44, "atomicMass": "101.07",
+    "category": "transition-metal", "group": 8, "period": 5,
+    "electronConfig": "[Kr] 4d⁷ 5s¹",
+    "boilingPoint": "4150°C", "meltingPoint": "2334°C", "density": "12.45 g/cm³",
+    "discoveredBy": "Karl Ernst Claus", "discoveryYear": "1844",
+    "commonUses": "[\"Electrical contacts\", \"Hard disk coatings\", \"Catalysts\", \"Solar cells (dye-sensitized)\"]",
+    "funFactSeed": "Ruthenium is named after Ruthenia, the Latin name for Russia. A tiny amount of ruthenium (0.1%) added to titanium makes it 100x more corrosion-resistant. It's one of the rarest elements in Earth's crust."
+  },
+  {
+    "id": 45, "symbol": "Rh", "name": "Rhodium", "atomicNumber": 45, "atomicMass": "102.906",
+    "category": "transition-metal", "group": 9, "period": 5,
+    "electronConfig": "[Kr] 4d⁸ 5s¹",
+    "boilingPoint": "3695°C", "meltingPoint": "1964°C", "density": "12.41 g/cm³",
+    "discoveredBy": "William Hyde Wollaston", "discoveryYear": "1803",
+    "commonUses": "[\"Catalytic converters\", \"Jewelry plating\", \"Electrical contacts\", \"Laboratory equipment\"]",
+    "funFactSeed": "Rhodium is one of the rarest and most expensive metals on Earth — often more costly than gold. It's a critical component of catalytic converters in cars, where it converts toxic nitrogen oxides into harmless nitrogen and oxygen."
+  },
+  {
+    "id": 46, "symbol": "Pd", "name": "Palladium", "atomicNumber": 46, "atomicMass": "106.42",
+    "category": "transition-metal", "group": 10, "period": 5,
+    "electronConfig": "[Kr] 4d¹⁰",
+    "boilingPoint": "2963°C", "meltingPoint": "1554.9°C", "density": "12.023 g/cm³",
+    "discoveredBy": "William Hyde Wollaston", "discoveryYear": "1803",
+    "commonUses": "[\"Catalytic converters\", \"Jewelry (white gold)\", \"Hydrogen purification\", \"Electronics\"]",
+    "funFactSeed": "Palladium can absorb up to 900 times its own volume of hydrogen gas — a remarkable property used to purify hydrogen. It was named after the asteroid Pallas, discovered just two years before the element."
+  },
+  {
+    "id": 47, "symbol": "Ag", "name": "Silver", "atomicNumber": 47, "atomicMass": "107.868",
+    "category": "transition-metal", "group": 11, "period": 5,
+    "electronConfig": "[Kr] 4d¹⁰ 5s¹",
+    "boilingPoint": "2162°C", "meltingPoint": "961.78°C", "density": "10.501 g/cm³",
+    "discoveredBy": "Ancient times", "discoveryYear": "Prehistoric",
+    "commonUses": "[\"Jewelry & silverware\", \"Photography (AgBr)\", \"Electronics\", \"Antimicrobial coatings\"]",
+    "funFactSeed": "Silver has the highest electrical and thermal conductivity of any element — better than copper, gold, or aluminum. It's also naturally antibacterial: 'born with a silver spoon in your mouth' originally meant wealthy babies were healthier because silver utensils killed bacteria."
+  },
+  {
+    "id": 48, "symbol": "Cd", "name": "Cadmium", "atomicNumber": 48, "atomicMass": "112.411",
+    "category": "transition-metal", "group": 12, "period": 5,
+    "electronConfig": "[Kr] 4d¹⁰ 5s²",
+    "boilingPoint": "767°C", "meltingPoint": "321.07°C", "density": "8.65 g/cm³",
+    "discoveredBy": "Friedrich Strohmeyer", "discoveryYear": "1817",
+    "commonUses": "[\"Nickel-cadmium batteries\", \"Cadmium yellow pigment\", \"Nuclear reactor control rods\", \"Solar cells (CdTe)\"]",
+    "funFactSeed": "Cadmium sulfide is a vivid yellow pigment used by Monet, Van Gogh, and other Impressionists — cadmium yellow. It's toxic but extremely stable, which is why many old masterworks retain such brilliant yellows while others have faded."
+  },
+  {
+    "id": 49, "symbol": "In", "name": "Indium", "atomicNumber": 49, "atomicMass": "114.818",
+    "category": "post-transition-metal", "group": 13, "period": 5,
+    "electronConfig": "[Kr] 4d¹⁰ 5s² 5p¹",
+    "boilingPoint": "2072°C", "meltingPoint": "156.6°C", "density": "7.31 g/cm³",
+    "discoveredBy": "Ferdinand Reich & Hieronymous Theodor Richter", "discoveryYear": "1863",
+    "commonUses": "[\"Touchscreen coatings (ITO)\", \"Semiconductors\", \"Solders\", \"Thin-film solar cells\"]",
+    "funFactSeed": "The transparent touchscreen on your smartphone likely contains indium tin oxide (ITO) — an indium compound that conducts electricity while remaining see-through. Indium is so rare that smartphones are actually a non-trivial sink for global indium supply."
+  },
+  {
+    "id": 50, "symbol": "Sn", "name": "Tin", "atomicNumber": 50, "atomicMass": "118.710",
+    "category": "post-transition-metal", "group": 14, "period": 5,
+    "electronConfig": "[Kr] 4d¹⁰ 5s² 5p²",
+    "boilingPoint": "2602°C", "meltingPoint": "231.93°C", "density": "7.287 g/cm³",
+    "discoveredBy": "Ancient times", "discoveryYear": "Prehistoric",
+    "commonUses": "[\"Soldering\", \"Tin cans (steel coating)\", \"Bronze alloy (with copper)\", \"Window glass coating\"]",
+    "funFactSeed": "Tin 'cries' — when you bend a tin bar, you can hear a crackling sound called 'tin cry' caused by crystals grinding against each other. Tin also suffers 'tin pest': at very cold temperatures it transforms from shiny metal into gray powder, which may have contributed to Napoleon's Russian campaign disaster (tin buttons on uniforms)."
+  },
+  {
+    "id": 51, "symbol": "Sb", "name": "Antimony", "atomicNumber": 51, "atomicMass": "121.760",
+    "category": "metalloid", "group": 15, "period": 5,
+    "electronConfig": "[Kr] 4d¹⁰ 5s² 5p³",
+    "boilingPoint": "1587°C", "meltingPoint": "630.63°C", "density": "6.697 g/cm³",
+    "discoveredBy": "Ancient times", "discoveryYear": "Prehistoric",
+    "commonUses": "[\"Flame retardants\", \"Lead-acid batteries (hardener)\", \"Semiconductors\", \"Ancient cosmetics (kohl)\"]",
+    "funFactSeed": "Antimony sulfide (kohl) was used as eye makeup in ancient Egypt and the Middle East for thousands of years. Its symbol Sb comes from 'stibium,' the Latin name. Ancient Egyptians may have used it as an antiseptic eye treatment as well."
+  },
+  {
+    "id": 52, "symbol": "Te", "name": "Tellurium", "atomicNumber": 52, "atomicMass": "127.60",
+    "category": "metalloid", "group": 16, "period": 5,
+    "electronConfig": "[Kr] 4d¹⁰ 5s² 5p⁴",
+    "boilingPoint": "988°C", "meltingPoint": "449.51°C", "density": "6.24 g/cm³",
+    "discoveredBy": "Franz-Joseph Müller von Reichenstein", "discoveryYear": "1782",
+    "commonUses": "[\"CdTe solar panels\", \"Phase-change memory (DVDs)\", \"Rubber vulcanization\", \"Thermoelectric devices\"]",
+    "funFactSeed": "Tellurium is one of the rarest stable elements in Earth's crust — rarer than platinum. Yet cadmium telluride solar panels are the second most common solar technology in the world. Even tiny amounts of tellurium ingested can make your breath smell like garlic for weeks."
+  },
+  {
+    "id": 53, "symbol": "I", "name": "Iodine", "atomicNumber": 53, "atomicMass": "126.904",
+    "category": "halogen", "group": 17, "period": 5,
+    "electronConfig": "[Kr] 4d¹⁰ 5s² 5p⁵",
+    "boilingPoint": "184.3°C", "meltingPoint": "113.7°C", "density": "4.933 g/cm³",
+    "discoveredBy": "Bernard Courtois", "discoveryYear": "1811",
+    "commonUses": "[\"Antiseptic\", \"Thyroid hormones\", \"Iodized salt\", \"Photography\"]",
+    "funFactSeed": "Iodine sublimates — it goes directly from solid to purple vapor without becoming liquid at standard conditions. Your thyroid gland concentrates almost all the iodine in your body to make thyroid hormones. Iodine deficiency is the leading preventable cause of intellectual disability worldwide."
+  },
+  {
+    "id": 54, "symbol": "Xe", "name": "Xenon", "atomicNumber": 54, "atomicMass": "131.293",
+    "category": "noble-gas", "group": 18, "period": 5,
+    "electronConfig": "[Kr] 4d¹⁰ 5s² 5p⁶",
+    "boilingPoint": "-108.09°C", "meltingPoint": "-111.75°C", "density": "0.005887 g/cm³",
+    "discoveredBy": "William Ramsay & Morris Travers", "discoveryYear": "1898",
+    "commonUses": "[\"Flash lamps & strobe lights\", \"Ion propulsion (spacecraft)\", \"General anesthesia\", \"Medical imaging\"]",
+    "funFactSeed": "Xenon was the first noble gas to form a stable chemical compound — Neil Bartlett made XePtF₆ in 1962, shattering the assumption that noble gases were completely unreactive. Xenon is also used as spacecraft propellant in ion thrusters."
+  },
+  {
+    "id": 55, "symbol": "Cs", "name": "Caesium", "atomicNumber": 55, "atomicMass": "132.905",
+    "category": "alkali-metal", "group": 1, "period": 6,
+    "electronConfig": "[Xe] 6s¹",
+    "boilingPoint": "671°C", "meltingPoint": "28.44°C", "density": "1.93 g/cm³",
+    "discoveredBy": "Robert Bunsen & Gustav Kirchhoff", "discoveryYear": "1860",
+    "commonUses": "[\"Atomic clocks (defining the second)\", \"Oil drilling fluids\", \"Photoelectric cells\", \"Catalysts\"]",
+    "funFactSeed": "The international definition of the second is based on caesium: 9,192,631,770 oscillations of the caesium-133 atom. Every GPS satellite, internet network, and financial transaction timestamp ultimately depends on caesium atomic clocks."
+  },
+  {
+    "id": 56, "symbol": "Ba", "name": "Barium", "atomicNumber": 56, "atomicMass": "137.327",
+    "category": "alkaline-earth-metal", "group": 2, "period": 6,
+    "electronConfig": "[Xe] 6s²",
+    "boilingPoint": "1870°C", "meltingPoint": "729°C", "density": "3.51 g/cm³",
+    "discoveredBy": "Humphry Davy", "discoveryYear": "1808",
+    "commonUses": "[\"Barium meal (X-ray contrast)\", \"Fireworks (green color)\", \"Oil drilling mud\", \"Vacuum tubes getter\"]",
+    "funFactSeed": "Barium sulfate is so insoluble and opaque to X-rays that patients drink it as a 'barium meal' to illuminate the digestive tract for imaging. Despite barium compounds being highly toxic, BaSO₄ passes through your body completely safely."
+  },
+  {
+    "id": 57, "symbol": "La", "name": "Lanthanum", "atomicNumber": 57, "atomicMass": "138.905",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 5d¹ 6s²",
+    "boilingPoint": "3464°C", "meltingPoint": "920°C", "density": "6.162 g/cm³",
+    "discoveredBy": "Carl Gustaf Mosander", "discoveryYear": "1839",
+    "commonUses": "[\"Camera & telescope lenses\", \"Nickel-metal hydride batteries\", \"Petroleum cracking catalysts\", \"Carbon arc lights\"]",
+    "funFactSeed": "Lanthanum means 'hidden' in Greek — it was extremely difficult to separate from other rare earth elements when first discovered. Its oxide is added to glass to create high-refractive-index lenses used in cameras and telescopes."
+  },
+  {
+    "id": 58, "symbol": "Ce", "name": "Cerium", "atomicNumber": 58, "atomicMass": "140.116",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f¹ 5d¹ 6s²",
+    "boilingPoint": "3443°C", "meltingPoint": "798°C", "density": "6.770 g/cm³",
+    "discoveredBy": "Martin Heinrich Klaproth / Jöns Jacob Berzelius", "discoveryYear": "1803",
+    "commonUses": "[\"Catalytic converters\", \"Self-cleaning ovens (CeO₂)\", \"Glass polishing\", \"Lighter flints\"]",
+    "funFactSeed": "The 'flint' in cigarette lighters isn't actually flint — it's mostly cerium (ferrocerium alloy). When struck, it produces a shower of hot sparks. Cerium is also used in catalytic converters where it stores and releases oxygen to help complete combustion."
+  },
+  {
+    "id": 59, "symbol": "Pr", "name": "Praseodymium", "atomicNumber": 59, "atomicMass": "140.908",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f³ 6s²",
+    "boilingPoint": "3520°C", "meltingPoint": "931°C", "density": "6.77 g/cm³",
+    "discoveredBy": "Carl Auer von Welsbach", "discoveryYear": "1885",
+    "commonUses": "[\"Strong permanent magnets (NdFeB)\", \"Welder's goggles (didymium glass)\", \"Aircraft engine alloys\", \"Yellow/green glass colorant\"]",
+    "funFactSeed": "Praseodymium means 'green twin' in Greek. Welder's goggles use didymium glass (a mix of praseodymium and neodymium) to filter the specific orange sodium flare from flames, letting welders see clearly."
+  },
+  {
+    "id": 60, "symbol": "Nd", "name": "Neodymium", "atomicNumber": 60, "atomicMass": "144.242",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f⁴ 6s²",
+    "boilingPoint": "3074°C", "meltingPoint": "1016°C", "density": "7.01 g/cm³",
+    "discoveredBy": "Carl Auer von Welsbach", "discoveryYear": "1885",
+    "commonUses": "[\"Strongest permanent magnets (NdFeB)\", \"Headphone & speaker magnets\", \"Wind turbine generators\", \"Hard disk drives\"]",
+    "funFactSeed": "Neodymium-iron-boron (NdFeB) magnets are the strongest permanent magnets ever made. Every electric vehicle motor, wind turbine, and MRI machine depends on them. The modern clean energy transition critically depends on neodymium mining."
+  },
+  {
+    "id": 61, "symbol": "Pm", "name": "Promethium", "atomicNumber": 61, "atomicMass": "(145)",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f⁵ 6s²",
+    "boilingPoint": "3000°C", "meltingPoint": "1042°C", "density": "7.26 g/cm³",
+    "discoveredBy": "Jacob A. Marinsky et al.", "discoveryYear": "1945",
+    "commonUses": "[\"Nuclear batteries (RTGs)\", \"Luminous paint (historical)\", \"Thickness gauges\"]",
+    "funFactSeed": "Promethium is one of only two elements below uranium with no stable isotopes. Named after Prometheus who stole fire from the gods, it barely exists in nature — only tiny amounts from natural uranium decay. All practical promethium comes from nuclear reactors."
+  },
+  {
+    "id": 62, "symbol": "Sm", "name": "Samarium", "atomicNumber": 62, "atomicMass": "150.36",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f⁶ 6s²",
+    "boilingPoint": "1794°C", "meltingPoint": "1074°C", "density": "7.52 g/cm³",
+    "discoveredBy": "Paul Emile Lecoq de Boisbaudran", "discoveryYear": "1879",
+    "commonUses": "[\"Samarium-cobalt magnets\", \"Cancer treatment (Sm-153)\", \"Infrared absorbing glass\", \"Catalysts\"]",
+    "funFactSeed": "Samarium-cobalt magnets were the strongest permanent magnets before neodymium magnets arrived. They still outperform NdFeB at high temperatures, so they're used in jet engines and military applications where heat resistance matters."
+  },
+  {
+    "id": 63, "symbol": "Eu", "name": "Europium", "atomicNumber": 63, "atomicMass": "151.964",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f⁷ 6s²",
+    "boilingPoint": "1529°C", "meltingPoint": "822°C", "density": "5.244 g/cm³",
+    "discoveredBy": "Eugène-Anatole Demarçay", "discoveryYear": "1901",
+    "commonUses": "[\"Red phosphors in LED & TV screens\", \"Euro banknote security features\", \"Fluorescent lighting\", \"Medical imaging contrast\"]",
+    "funFactSeed": "Europium fluorescence is used as an anti-counterfeiting feature in Euro banknotes — they glow under UV light. Europium also provides the vivid red in color TV screens and modern LED lighting."
+  },
+  {
+    "id": 64, "symbol": "Gd", "name": "Gadolinium", "atomicNumber": 64, "atomicMass": "157.25",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f⁷ 5d¹ 6s²",
+    "boilingPoint": "3273°C", "meltingPoint": "1313°C", "density": "7.90 g/cm³",
+    "discoveredBy": "Jean Charles Galissard de Marignac", "discoveryYear": "1880",
+    "commonUses": "[\"MRI contrast agent\", \"Nuclear reactor neutron shielding\", \"Magnetocaloric refrigeration\", \"Phosphors\"]",
+    "funFactSeed": "Gadolinium compounds are injected into patients before MRI scans to improve contrast — the paramagnetic gadolinium ion alters water proton relaxation times. Gadolinium also has the highest neutron absorption cross-section of any stable element."
+  },
+  {
+    "id": 65, "symbol": "Tb", "name": "Terbium", "atomicNumber": 65, "atomicMass": "158.925",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f⁹ 6s²",
+    "boilingPoint": "3230°C", "meltingPoint": "1356°C", "density": "8.23 g/cm³",
+    "discoveredBy": "Carl Gustaf Mosander", "discoveryYear": "1843",
+    "commonUses": "[\"Green phosphors in LED & TV displays\", \"Terfenol-D magnetostrictive alloy\", \"Solid-state devices\", \"Fuel cells\"]",
+    "funFactSeed": "Terbium is in the Terfenol-D alloy, which changes shape when exposed to a magnetic field (magnetostriction). This makes it useful for sonar transducers and speakers that convert electrical signals to physical vibrations."
+  },
+  {
+    "id": 66, "symbol": "Dy", "name": "Dysprosium", "atomicNumber": 66, "atomicMass": "162.500",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁰ 6s²",
+    "boilingPoint": "2567°C", "meltingPoint": "1412°C", "density": "8.540 g/cm³",
+    "discoveredBy": "Paul Emile Lecoq de Boisbaudran", "discoveryYear": "1886",
+    "commonUses": "[\"Neodymium magnet additive (heat resistance)\", \"Nuclear reactor control rods\", \"Magnetostrictive alloys\", \"Data storage\"]",
+    "funFactSeed": "Dysprosium's name means 'hard to get' in Greek — it was notoriously difficult to isolate in pure form. Small additions of dysprosium to NdFeB magnets dramatically improve their performance at high temperatures, making them viable for electric vehicle motors."
+  },
+  {
+    "id": 67, "symbol": "Ho", "name": "Holmium", "atomicNumber": 67, "atomicMass": "164.930",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f¹¹ 6s²",
+    "boilingPoint": "2720°C", "meltingPoint": "1474°C", "density": "8.79 g/cm³",
+    "discoveredBy": "Marc Delafontaine & Jacques-Louis Soret", "discoveryYear": "1878",
+    "commonUses": "[\"Holmium lasers (surgical)\", \"Nuclear reactor control rods\", \"Magnetic flux concentrators\", \"Glass colorant\"]",
+    "funFactSeed": "Holmium has the highest magnetic moment of any naturally occurring element. Holmium lasers (2100 nm wavelength) are used in urology to vaporize kidney stones without surgery — the wavelength is specifically chosen to be absorbed by water in tissue."
+  },
+  {
+    "id": 68, "symbol": "Er", "name": "Erbium", "atomicNumber": 68, "atomicMass": "167.259",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f¹² 6s²",
+    "boilingPoint": "2868°C", "meltingPoint": "1529°C", "density": "9.066 g/cm³",
+    "discoveredBy": "Carl Gustaf Mosander", "discoveryYear": "1843",
+    "commonUses": "[\"Fiber optic amplifiers (EDFA)\", \"Infrared lasers\", \"Sunglasses & welder's glass\", \"Medical lasers\"]",
+    "funFactSeed": "Erbium is the reason the internet works at long distances. Erbium-doped fiber amplifiers (EDFAs) boost optical signals in fiber optic cables without converting them to electrical signals. Without erbium, transatlantic fiber optic communication wouldn't be practical."
+  },
+  {
+    "id": 69, "symbol": "Tm", "name": "Thulium", "atomicNumber": 69, "atomicMass": "168.934",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f¹³ 6s²",
+    "boilingPoint": "1950°C", "meltingPoint": "1545°C", "density": "9.32 g/cm³",
+    "discoveredBy": "Per Teodor Cleve", "discoveryYear": "1879",
+    "commonUses": "[\"Portable X-ray machines\", \"Surgical lasers\", \"High-temperature superconductors\", \"Ferrites\"]",
+    "funFactSeed": "Thulium-170 emits gamma rays and is used in portable, battery-operated X-ray machines — no electrical power source needed. This makes field diagnostics possible in remote areas. Thulium is the rarest of the 'stable' lanthanides."
+  },
+  {
+    "id": 70, "symbol": "Yb", "name": "Ytterbium", "atomicNumber": 70, "atomicMass": "173.045",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 6s²",
+    "boilingPoint": "1196°C", "meltingPoint": "824°C", "density": "6.90 g/cm³",
+    "discoveredBy": "Jean Charles Galissard de Marignac", "discoveryYear": "1878",
+    "commonUses": "[\"Atomic clocks (most accurate)\", \"Fiber lasers\", \"Stainless steel improver\", \"Stress gauges\"]",
+    "funFactSeed": "Ytterbium atomic clocks are the most accurate timekeepers ever built — they'd lose only 1 second in 10 billion years. This precision is crucial for testing general relativity and may eventually redefine the SI second."
+  },
+  {
+    "id": 71, "symbol": "Lu", "name": "Lutetium", "atomicNumber": 71, "atomicMass": "174.967",
+    "category": "lanthanide", "group": null, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d¹ 6s²",
+    "boilingPoint": "3402°C", "meltingPoint": "1663°C", "density": "9.841 g/cm³",
+    "discoveredBy": "Georges Urbain", "discoveryYear": "1907",
+    "commonUses": "[\"PET scanner detectors\", \"Cancer radiotherapy (Lu-177)\", \"Catalysts\", \"Specialty alloys\"]",
+    "funFactSeed": "Lutetium-177 is a targeted radioactive therapy for certain cancers — it's attached to molecules that seek out cancer cells and then irradiates them from the inside. It's an emerging treatment for neuroendocrine tumors and prostate cancer."
+  },
+  {
+    "id": 72, "symbol": "Hf", "name": "Hafnium", "atomicNumber": 72, "atomicMass": "178.49",
+    "category": "transition-metal", "group": 4, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d² 6s²",
+    "boilingPoint": "4603°C", "meltingPoint": "2233°C", "density": "13.31 g/cm³",
+    "discoveredBy": "Dirk Coster & George de Hevesy", "discoveryYear": "1923",
+    "commonUses": "[\"Nuclear reactor control rods\", \"Plasma cutting torches\", \"Microchip gate dielectrics\", \"Superalloys\"]",
+    "funFactSeed": "Hafnium was the second-to-last stable element to be discovered. It was predicted by the periodic table but notoriously hard to separate from zirconium (they're chemically nearly identical). Intel uses hafnium oxide in modern transistor gate dielectrics, a major breakthrough in the 2000s."
+  },
+  {
+    "id": 73, "symbol": "Ta", "name": "Tantalum", "atomicNumber": 73, "atomicMass": "180.948",
+    "category": "transition-metal", "group": 5, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d³ 6s²",
+    "boilingPoint": "5458°C", "meltingPoint": "3017°C", "density": "16.69 g/cm³",
+    "discoveredBy": "Anders Gustaf Ekeberg", "discoveryYear": "1802",
+    "commonUses": "[\"Capacitors in smartphones & laptops\", \"Surgical implants\", \"Chemical processing equipment\", \"Jet engine components\"]",
+    "funFactSeed": "Tantalum capacitors are in virtually every smartphone and laptop — they store electrical charge in a tiny, efficient package. The mineral coltan (containing tantalum) has fueled conflicts in the Democratic Republic of Congo, linking your phone to a complex global supply chain."
+  },
+  {
+    "id": 74, "symbol": "W", "name": "Tungsten", "atomicNumber": 74, "atomicMass": "183.84",
+    "category": "transition-metal", "group": 6, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d⁴ 6s²",
+    "boilingPoint": "5555°C", "meltingPoint": "3422°C", "density": "19.3 g/cm³",
+    "discoveredBy": "Carl Wilhelm Scheele / Juan José & Fausto Elhuyar", "discoveryYear": "1783",
+    "commonUses": "[\"Incandescent light bulb filaments\", \"Cutting tools & drill bits\", \"X-ray tubes\", \"Ammunition (kinetic penetrators)\"]",
+    "funFactSeed": "Tungsten has the highest melting point of any pure metal (3422°C) and the highest boiling point of any element. Its symbol W comes from 'wolfram,' its German name. A tungsten filament glows white-hot inside a light bulb without melting."
+  },
+  {
+    "id": 75, "symbol": "Re", "name": "Rhenium", "atomicNumber": 75, "atomicMass": "186.207",
+    "category": "transition-metal", "group": 7, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d⁵ 6s²",
+    "boilingPoint": "5596°C", "meltingPoint": "3186°C", "density": "21.02 g/cm³",
+    "discoveredBy": "Masataka Ogawa / Walter Noddack et al.", "discoveryYear": "1925",
+    "commonUses": "[\"Jet engine turbine blades (Ni-Re superalloys)\", \"Petroleum refining catalysts\", \"Thermocouples\", \"Electrical contacts\"]",
+    "funFactSeed": "Rhenium was the last naturally occurring stable element to be discovered. It's extraordinarily rare and expensive. Adding just 3-6% rhenium to nickel superalloys dramatically improves their high-temperature strength — critical for jet engine turbine blades that operate near their melting point."
+  },
+  {
+    "id": 76, "symbol": "Os", "name": "Osmium", "atomicNumber": 76, "atomicMass": "190.23",
+    "category": "transition-metal", "group": 8, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d⁶ 6s²",
+    "boilingPoint": "5012°C", "meltingPoint": "3033°C", "density": "22.59 g/cm³",
+    "discoveredBy": "Smithson Tennant", "discoveryYear": "1803",
+    "commonUses": "[\"Fountain pen tips\", \"Electrical contacts\", \"Fingerprint detection (OsO₄)\", \"Catalyst\"]",
+    "funFactSeed": "Osmium is the densest naturally occurring element — a piece the size of a baseball would weigh about 15 kg. Osmium tetroxide (OsO₄) is used to stain biological tissue for electron microscopy and to detect fingerprints, but it's extremely toxic."
+  },
+  {
+    "id": 77, "symbol": "Ir", "name": "Iridium", "atomicNumber": 77, "atomicMass": "192.217",
+    "category": "transition-metal", "group": 9, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d⁷ 6s²",
+    "boilingPoint": "4428°C", "meltingPoint": "2446°C", "density": "22.56 g/cm³",
+    "discoveredBy": "Smithson Tennant", "discoveryYear": "1803",
+    "commonUses": "[\"Spark plugs\", \"Crucibles for high-temperature work\", \"International Prototype of the Kilogram (Pt-Ir)\", \"Satellite components\"]",
+    "funFactSeed": "A thin layer of iridium-rich clay marks the K-Pg boundary worldwide — the geological signature of the asteroid impact that killed the dinosaurs 66 million years ago. Iridium is so rare on Earth's surface (most sank to the core) that its presence in that layer was the key clue that an extraterrestrial object caused the extinction."
+  },
+  {
+    "id": 78, "symbol": "Pt", "name": "Platinum", "atomicNumber": 78, "atomicMass": "195.084",
+    "category": "transition-metal", "group": 10, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d⁹ 6s¹",
+    "boilingPoint": "3825°C", "meltingPoint": "1768.3°C", "density": "21.45 g/cm³",
+    "discoveredBy": "Antonio de Ulloa", "discoveryYear": "1735",
+    "commonUses": "[\"Catalytic converters\", \"Jewelry\", \"Laboratory equipment\", \"Anticancer drugs (cisplatin)\"]",
+    "funFactSeed": "Platinum catalytic converters in cars convert 90%+ of toxic exhaust gases into less harmful ones. Cisplatin, a platinum-based drug, is one of the most widely used and effective chemotherapy agents, treating testicular, ovarian, and bladder cancers."
+  },
+  {
+    "id": 79, "symbol": "Au", "name": "Gold", "atomicNumber": 79, "atomicMass": "196.967",
+    "category": "transition-metal", "group": 11, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d¹⁰ 6s¹",
+    "boilingPoint": "2856°C", "meltingPoint": "1064.18°C", "density": "19.30 g/cm³",
+    "discoveredBy": "Ancient times", "discoveryYear": "Prehistoric",
+    "commonUses": "[\"Jewelry & currency\", \"Electronics (connectors)\", \"Dentistry\", \"Nanoparticle medicine\"]",
+    "funFactSeed": "Gold's yellow color is actually a relativistic effect — its electrons move fast enough that relativistic mass increase causes d-orbitals to contract, shifting the absorption of light into the blue range and reflecting yellow. Without relativity, gold would be silver-white like most metals."
+  },
+  {
+    "id": 80, "symbol": "Hg", "name": "Mercury", "atomicNumber": 80, "atomicMass": "200.592",
+    "category": "transition-metal", "group": 12, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d¹⁰ 6s²",
+    "boilingPoint": "356.73°C", "meltingPoint": "-38.83°C", "density": "13.534 g/cm³",
+    "discoveredBy": "Ancient times", "discoveryYear": "Prehistoric",
+    "commonUses": "[\"Thermometers (historical)\", \"Fluorescent lamps\", \"Gold/silver mining (amalgamation)\", \"Dental amalgam\"]",
+    "funFactSeed": "Mercury is the only metal that is liquid at room temperature (along with bromine for non-metals). Its surface tension is so high that it forms perfect spheres rather than spreading out. Mercury poisoning can cause madness — hence 'mad as a hatter,' from hat makers who used mercury nitrate to felt hats."
+  },
+  {
+    "id": 81, "symbol": "Tl", "name": "Thallium", "atomicNumber": 81, "atomicMass": "204.38",
+    "category": "post-transition-metal", "group": 13, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹",
+    "boilingPoint": "1473°C", "meltingPoint": "304°C", "density": "11.85 g/cm³",
+    "discoveredBy": "William Crookes", "discoveryYear": "1861",
+    "commonUses": "[\"Infrared detectors\", \"Cardiac stress tests (Tl-201)\", \"High-refractive-index glass\", \"Historical rat poison\"]",
+    "funFactSeed": "Thallium was historically used as a poison because it's odorless, tasteless, and causes slow, agonizing death that mimics other diseases — it was called 'the poisoner's poison.' It works by blocking potassium transport in cells. It's now tightly controlled."
+  },
+  {
+    "id": 82, "symbol": "Pb", "name": "Lead", "atomicNumber": 82, "atomicMass": "207.2",
+    "category": "post-transition-metal", "group": 14, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p²",
+    "boilingPoint": "1749°C", "meltingPoint": "327.46°C", "density": "11.34 g/cm³",
+    "discoveredBy": "Ancient times", "discoveryYear": "Prehistoric",
+    "commonUses": "[\"Lead-acid batteries\", \"Radiation shielding\", \"Solder\", \"Historical water pipes\"]",
+    "funFactSeed": "Lead plumbing gave us the word 'plumber' (from plumbum, lead's Latin name). Some historians argue that lead water pipes and lead-sweetened wine contributed to the decline of the Roman Empire by causing widespread lead poisoning in the aristocracy."
+  },
+  {
+    "id": 83, "symbol": "Bi", "name": "Bismuth", "atomicNumber": 83, "atomicMass": "208.980",
+    "category": "post-transition-metal", "group": 15, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p³",
+    "boilingPoint": "1564°C", "meltingPoint": "271.5°C", "density": "9.79 g/cm³",
+    "discoveredBy": "Claude François Geoffroy", "discoveryYear": "1753",
+    "commonUses": "[\"Pepto-Bismol (bismuth subsalicylate)\", \"Lead-free solders\", \"Cosmetics (bismuth oxychloride)\", \"Fire sprinklers\"]",
+    "funFactSeed": "Bismuth crystals form stunning geometric, staircase-like shapes with rainbow iridescent surfaces due to thin-film interference of the oxide layer. Bismuth is actually very mildly radioactive — it's the heaviest 'stable' element, but Bi-209 has a half-life of 2×10¹⁹ years, longer than the universe."
+  },
+  {
+    "id": 84, "symbol": "Po", "name": "Polonium", "atomicNumber": 84, "atomicMass": "(209)",
+    "category": "post-transition-metal", "group": 16, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁴",
+    "boilingPoint": "962°C", "meltingPoint": "254°C", "density": "9.32 g/cm³",
+    "discoveredBy": "Marie & Pierre Curie", "discoveryYear": "1898",
+    "commonUses": "[\"Anti-static devices\", \"Nuclear batteries (RTGs)\", \"Neutron sources\", \"Assassination (infamously)\"]",
+    "funFactSeed": "Polonium was discovered by Marie Curie, who named it after her homeland Poland. Po-210 is so intensely radioactive that 1 gram generates 140 watts of heat — a lethal dose is a few micrograms. It was used to assassinate Alexander Litvinenko in London in 2006."
+  },
+  {
+    "id": 85, "symbol": "At", "name": "Astatine", "atomicNumber": 85, "atomicMass": "(210)",
+    "category": "halogen", "group": 17, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁵",
+    "boilingPoint": "337°C (est.)", "meltingPoint": "302°C (est.)", "density": "~7 g/cm³ (est.)",
+    "discoveredBy": "Dale R. Corson et al.", "discoveryYear": "1940",
+    "commonUses": "[\"Cancer radiotherapy research (At-211)\"]",
+    "funFactSeed": "Astatine is the rarest naturally occurring element — at any given moment, the entire Earth contains less than 30 grams of it total. Its longest-lived isotope has a half-life of just 8.1 hours. Yet At-211 is intensely studied for targeted cancer therapy."
+  },
+  {
+    "id": 86, "symbol": "Rn", "name": "Radon", "atomicNumber": 86, "atomicMass": "(222)",
+    "category": "noble-gas", "group": 18, "period": 6,
+    "electronConfig": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁶",
+    "boilingPoint": "-61.7°C", "meltingPoint": "-71°C", "density": "0.00973 g/cm³",
+    "discoveredBy": "Friedrich Ernst Dorn", "discoveryYear": "1900",
+    "commonUses": "[\"Earthquake prediction research\", \"Historical cancer treatment\", \"Radon testing (safety)\"]",
+    "funFactSeed": "Radon is the second leading cause of lung cancer in the US after smoking, responsible for ~21,000 deaths per year. It seeps from the ground (from uranium decay) into basements. It's colorless, odorless, and radioactive — a true invisible hazard."
+  },
+  {
+    "id": 87, "symbol": "Fr", "name": "Francium", "atomicNumber": 87, "atomicMass": "(223)",
+    "category": "alkali-metal", "group": 1, "period": 7,
+    "electronConfig": "[Rn] 7s¹",
+    "boilingPoint": "677°C (est.)", "meltingPoint": "21°C (est.)", "density": "~1.87 g/cm³ (est.)",
+    "discoveredBy": "Marguerite Perey", "discoveryYear": "1939",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Francium is the second rarest naturally occurring element after astatine — only about 20-30 grams exist in Earth's crust at any time. It's the most unstable naturally occurring element. Discovered by Marguerite Perey, it was the last element discovered in nature before the synthetic era."
+  },
+  {
+    "id": 88, "symbol": "Ra", "name": "Radium", "atomicNumber": 88, "atomicMass": "(226)",
+    "category": "alkaline-earth-metal", "group": 2, "period": 7,
+    "electronConfig": "[Rn] 7s²",
+    "boilingPoint": "1737°C", "meltingPoint": "696°C", "density": "5.5 g/cm³",
+    "discoveredBy": "Marie & Pierre Curie", "discoveryYear": "1898",
+    "commonUses": "[\"Historical luminescent paint ('Radium Girls')\", \"Cancer treatment (historical)\", \"Neutron source\"]",
+    "funFactSeed": "Radium glows blue-green in the dark due to radioluminescence — it energizes surrounding air molecules. The 'Radium Girls' were factory workers who painted watch dials with radium paint in the 1910s-20s; they were told to point their brushes with their lips. Many died of radiation poisoning, and their legal fight helped establish occupational health rights."
+  },
+  {
+    "id": 89, "symbol": "Ac", "name": "Actinium", "atomicNumber": 89, "atomicMass": "(227)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 6d¹ 7s²",
+    "boilingPoint": "3198°C", "meltingPoint": "1050°C", "density": "10.07 g/cm³",
+    "discoveredBy": "André-Louis Debierne", "discoveryYear": "1899",
+    "commonUses": "[\"Neutron sources\", \"Cancer radiotherapy (Ac-225)\", \"Scientific research\"]",
+    "funFactSeed": "Actinium glows blue in the dark due to its intense radioactivity ionizing surrounding air. Actinium-225 is emerging as a powerful targeted alpha therapy agent for cancer, capable of killing single cancer cells with minimal collateral damage."
+  },
+  {
+    "id": 90, "symbol": "Th", "name": "Thorium", "atomicNumber": 90, "atomicMass": "232.038",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 6d² 7s²",
+    "boilingPoint": "4788°C", "meltingPoint": "1750°C", "density": "11.7 g/cm³",
+    "discoveredBy": "Jöns Jacob Berzelius", "discoveryYear": "1829",
+    "commonUses": "[\"Thorium nuclear reactors (proposed)\", \"Gas mantle lanterns (historical)\", \"High-temperature ceramics\", \"Magnesium alloys\"]",
+    "funFactSeed": "Thorium is three times more abundant than uranium and could theoretically fuel the world for thousands of years in liquid fluoride thorium reactors (LFTR). Thorium reactors produce far less long-lived waste than uranium reactors and can't melt down. It's a major research avenue for next-gen nuclear power."
+  },
+  {
+    "id": 91, "symbol": "Pa", "name": "Protactinium", "atomicNumber": 91, "atomicMass": "231.036",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f² 6d¹ 7s²",
+    "boilingPoint": "4027°C", "meltingPoint": "1568°C", "density": "15.37 g/cm³",
+    "discoveredBy": "Kasimir Fajans & Otto Göhring", "discoveryYear": "1913",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Protactinium is one of the rarest and most expensive elements — producing 125g for research in the 1960s required processing 60 tons of nuclear waste. It decays into actinium, which is how it got its name: 'proto-actinium' (parent of actinium)."
+  },
+  {
+    "id": 92, "symbol": "U", "name": "Uranium", "atomicNumber": 92, "atomicMass": "238.029",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f³ 6d¹ 7s²",
+    "boilingPoint": "4131°C", "meltingPoint": "1135°C", "density": "19.1 g/cm³",
+    "discoveredBy": "Martin Heinrich Klaproth", "discoveryYear": "1789",
+    "commonUses": "[\"Nuclear power fuel\", \"Nuclear weapons\", \"Depleted uranium armor/penetrators\", \"Historical glass coloring (uranium glass)\"]",
+    "funFactSeed": "Uranium glass glows brilliant green under UV light — it was popular Victorian tableware. Uranium has been powering nuclear reactors since the 1950s: a single uranium fuel pellet the size of a fingertip contains as much energy as 17,000 cubic feet of natural gas."
+  },
+  {
+    "id": 93, "symbol": "Np", "name": "Neptunium", "atomicNumber": 93, "atomicMass": "(237)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f⁴ 6d¹ 7s²",
+    "boilingPoint": "4000°C", "meltingPoint": "644°C", "density": "20.45 g/cm³",
+    "discoveredBy": "Edwin McMillan & Philip H. Abelson", "discoveryYear": "1940",
+    "commonUses": "[\"Neutron detection equipment\", \"Plutonium production (intermediate)\"]",
+    "funFactSeed": "Neptunium was the first transuranic element (beyond uranium) ever created, synthesized at Berkeley in 1940. It was named after Neptune, the next planet beyond Uranus (uranium's namesake). Following the planetary naming convention for new elements was a short-lived tradition."
+  },
+  {
+    "id": 94, "symbol": "Pu", "name": "Plutonium", "atomicNumber": 94, "atomicMass": "(244)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f⁶ 7s²",
+    "boilingPoint": "3228°C", "meltingPoint": "639.4°C", "density": "19.85 g/cm³",
+    "discoveredBy": "Glenn T. Seaborg et al.", "discoveryYear": "1940",
+    "commonUses": "[\"Nuclear weapons\", \"Nuclear power (MOX fuel)\", \"RTG spacecraft power (Pu-238)\"]",
+    "funFactSeed": "Plutonium-238 RTGs power deep space probes including Voyager 1 & 2 (still operating), New Horizons, and the Curiosity/Perseverance Mars rovers. The heat from its radioactive decay is converted to electricity — a nuclear battery with no moving parts that lasts for decades."
+  },
+  {
+    "id": 95, "symbol": "Am", "name": "Americium", "atomicNumber": 95, "atomicMass": "(243)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f⁷ 7s²",
+    "boilingPoint": "2011°C", "meltingPoint": "1176°C", "density": "13.67 g/cm³",
+    "discoveredBy": "Glenn T. Seaborg et al.", "discoveryYear": "1944",
+    "commonUses": "[\"Smoke detectors (Am-241)\", \"Neutron sources\", \"Industrial gauges\"]",
+    "funFactSeed": "There's americium in your smoke detector. Am-241 emits alpha particles that ionize air in the detector chamber, creating a small current. When smoke enters and disrupts this current, the alarm sounds. It's one of the most beneficial everyday applications of a radioactive element."
+  },
+  {
+    "id": 96, "symbol": "Cm", "name": "Curium", "atomicNumber": 96, "atomicMass": "(247)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f⁷ 6d¹ 7s²",
+    "boilingPoint": "3110°C", "meltingPoint": "1345°C", "density": "13.51 g/cm³",
+    "discoveredBy": "Glenn T. Seaborg et al.", "discoveryYear": "1944",
+    "commonUses": "[\"Alpha particle X-ray spectrometer (Mars rovers)\", \"Radioactive power sources\"]",
+    "funFactSeed": "Curium was named in honor of Marie and Pierre Curie. A curium-244 alpha particle X-ray spectrometer (APXS) is on the Mars Science Laboratory — it bombards rocks with alpha particles to determine their elemental composition. Martian geology, analyzed by a radioactive element named for a pioneering chemist."
+  },
+  {
+    "id": 97, "symbol": "Bk", "name": "Berkelium", "atomicNumber": 97, "atomicMass": "(247)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f⁹ 7s²",
+    "boilingPoint": "2627°C", "meltingPoint": "986°C", "density": "14.78 g/cm³",
+    "discoveredBy": "Glenn T. Seaborg et al.", "discoveryYear": "1949",
+    "commonUses": "[\"Scientific research only (precursor to Cf)\"]",
+    "funFactSeed": "Berkelium is named after Berkeley, California, where it was synthesized at the Lawrence Berkeley National Laboratory. Only microgram quantities have ever been made. Its most important role is as a target material to synthesize even heavier elements — it was used to create tennessine (element 117) in 2010."
+  },
+  {
+    "id": 98, "symbol": "Cf", "name": "Californium", "atomicNumber": 98, "atomicMass": "(251)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁰ 7s²",
+    "boilingPoint": "1743°C", "meltingPoint": "900°C", "density": "15.1 g/cm³",
+    "discoveredBy": "Glenn T. Seaborg et al.", "discoveryYear": "1950",
+    "commonUses": "[\"Neutron moisture gauges\", \"Startup neutron sources for nuclear reactors\", \"Cancer treatment\", \"Metal detector for gold/silver\"]",
+    "funFactSeed": "Californium-252 is one of the few nuclides that spontaneously fissions intensely enough to be a practical neutron source. Microgram quantities sell for ~$27 million per gram, making it one of the most expensive materials ever produced. A few micrograms can start a nuclear reactor."
+  },
+  {
+    "id": 99, "symbol": "Es", "name": "Einsteinium", "atomicNumber": 99, "atomicMass": "(252)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f¹¹ 7s²",
+    "boilingPoint": "996°C (est.)", "meltingPoint": "860°C", "density": "8.84 g/cm³",
+    "discoveredBy": "Albert Ghiorso et al.", "discoveryYear": "1952",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Einsteinium was discovered in the radioactive debris of the first hydrogen bomb test (Ivy Mike, 1952) — classified for years. Named in honor of Albert Einstein. Only nanogram quantities have ever been isolated, yet scientists have still managed to study its chemistry and even measure its bond lengths."
+  },
+  {
+    "id": 100, "symbol": "Fm", "name": "Fermium", "atomicNumber": 100, "atomicMass": "(257)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f¹² 7s²",
+    "boilingPoint": "1527°C (est.)", "meltingPoint": "1527°C (est.)", "density": "~9.7 g/cm³ (est.)",
+    "discoveredBy": "Albert Ghiorso et al.", "discoveryYear": "1952",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Fermium, named for Enrico Fermi, was also discovered in H-bomb fallout. It marks a practical limit for element synthesis — heavier elements can't be built up by neutron capture like fermium can. Everything beyond it must be made by smashing nuclei together, making the heavier transactinides even more elusive."
+  },
+  {
+    "id": 101, "symbol": "Md", "name": "Mendelevium", "atomicNumber": 101, "atomicMass": "(258)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f¹³ 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "827°C (est.)", "density": "~10.3 g/cm³ (est.)",
+    "discoveredBy": "Albert Ghiorso et al.", "discoveryYear": "1955",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Mendelevium was synthesized one atom at a time — the original experiment produced only 17 atoms. It was the first element created by bombarding a target with helium ions (alpha particles). Named for Dmitri Mendeleev, the father of the periodic table."
+  },
+  {
+    "id": 102, "symbol": "No", "name": "Nobelium", "atomicNumber": 102, "atomicMass": "(259)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "827°C (est.)", "density": "~9.9 g/cm³ (est.)",
+    "discoveredBy": "Albert Ghiorso et al. / JINR", "discoveryYear": "1958",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Nobelium's discovery was disputed — a Swedish team, a Soviet team, and an American team all claimed priority in the 1950s-60s. Named after Alfred Nobel (of the Nobel Prize), despite Nobel never having worked with transuranium chemistry. The naming was partly political during the Cold War."
+  },
+  {
+    "id": 103, "symbol": "Lr", "name": "Lawrencium", "atomicNumber": 103, "atomicMass": "(266)",
+    "category": "actinide", "group": null, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 7s² 7p¹",
+    "boilingPoint": "unknown", "meltingPoint": "1627°C (est.)", "density": "~15.6 g/cm³ (est.)",
+    "discoveredBy": "Albert Ghiorso et al.", "discoveryYear": "1961",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Lawrencium is the last actinide, named after Ernest Lawrence who invented the cyclotron — the device that made synthesizing heavy elements possible. Its electron configuration is unusual and disputed, a sign that at the very edge of the periodic table, relativistic effects scramble expected chemistry."
+  },
+  {
+    "id": 104, "symbol": "Rf", "name": "Rutherfordium", "atomicNumber": 104, "atomicMass": "(267)",
+    "category": "transition-metal", "group": 4, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d² 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "2100°C (est.)", "density": "~17 g/cm³ (est.)",
+    "discoveredBy": "JINR / Lawrence Berkeley", "discoveryYear": "1964",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Rutherfordium begins the transactinide elements — the 6d transition metals. Named after Ernest Rutherford, who discovered the atomic nucleus. At this atomic size, relativistic effects become so strong they fundamentally alter expected chemical behavior."
+  },
+  {
+    "id": 105, "symbol": "Db", "name": "Dubnium", "atomicNumber": 105, "atomicMass": "(268)",
+    "category": "transition-metal", "group": 5, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d³ 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~21.6 g/cm³ (est.)",
+    "discoveredBy": "JINR / Lawrence Berkeley", "discoveryYear": "1967",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Dubnium was another Cold War naming controversy — the Soviets called it nielsbohrium, the Americans called it hahnium. The name dubnium (after Dubna, Russia) was only settled by IUPAC in 1997. Its discovery was contested for decades between JINR and Berkeley."
+  },
+  {
+    "id": 106, "symbol": "Sg", "name": "Seaborgium", "atomicNumber": 106, "atomicMass": "(269)",
+    "category": "transition-metal", "group": 6, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d⁴ 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~23.35 g/cm³ (est.)",
+    "discoveredBy": "Lawrence Berkeley", "discoveryYear": "1974",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Seaborgium is named after Glenn T. Seaborg, who was still alive when the element was named — the first time a living person was honored this way. Seaborg quipped that this gave him 'the distinction of being the only person who could check into a hotel under his own name and be radioactive.'"
+  },
+  {
+    "id": 107, "symbol": "Bh", "name": "Bohrium", "atomicNumber": 107, "atomicMass": "(270)",
+    "category": "transition-metal", "group": 7, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d⁵ 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~26.5 g/cm³ (est.)",
+    "discoveredBy": "GSI Darmstadt", "discoveryYear": "1981",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Bohrium is named after Niels Bohr, whose model of the atom — electrons orbiting a nucleus in quantized shells — was foundational to understanding the periodic table. Only a few dozen atoms of bohrium have ever been created, each lasting less than a minute."
+  },
+  {
+    "id": 108, "symbol": "Hs", "name": "Hassium", "atomicNumber": 108, "atomicMass": "(277)",
+    "category": "transition-metal", "group": 8, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d⁶ 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~28.6 g/cm³ (est.)",
+    "discoveredBy": "GSI Darmstadt", "discoveryYear": "1984",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Hassium is named after Hesse (Hassia in Latin), the German state where GSI Darmstadt is located. Its chemistry has been studied despite half-lives of seconds — scientists measured it forms a volatile tetroxide (HsO₄), behaving like osmium directly above it on the periodic table."
+  },
+  {
+    "id": 109, "symbol": "Mt", "name": "Meitnerium", "atomicNumber": 109, "atomicMass": "(278)",
+    "category": "transition-metal", "group": 9, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d⁷ 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~27.5 g/cm³ (est.)",
+    "discoveredBy": "GSI Darmstadt", "discoveryYear": "1982",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Meitnerium is named after Lise Meitner, the physicist who co-discovered nuclear fission but was passed over for the Nobel Prize given to Otto Hahn alone. Many consider this one of history's greatest scientific injustices. The element naming was a posthumous honor."
+  },
+  {
+    "id": 110, "symbol": "Ds", "name": "Darmstadtium", "atomicNumber": 110, "atomicMass": "(281)",
+    "category": "transition-metal", "group": 10, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d⁸ 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~28.3 g/cm³ (est.)",
+    "discoveredBy": "GSI Darmstadt", "discoveryYear": "1994",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Darmstadtium was created by bombarding nickel atoms into lead at GSI Darmstadt, Germany. Only a handful of atoms have ever been observed. Its name honors the city of Darmstadt — a practical choice after the elaborate historical names ran thin."
+  },
+  {
+    "id": 111, "symbol": "Rg", "name": "Roentgenium", "atomicNumber": 111, "atomicMass": "(282)",
+    "category": "transition-metal", "group": 11, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d⁹ 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~26 g/cm³ (est.)",
+    "discoveredBy": "GSI Darmstadt", "discoveryYear": "1994",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Roentgenium honors Wilhelm Röntgen, discoverer of X-rays. Due to relativistic effects at this atomic number, roentgenium is predicted to behave very differently from gold (above it) — it might actually form a stable +5 oxidation state, which gold almost never does."
+  },
+  {
+    "id": 112, "symbol": "Cn", "name": "Copernicium", "atomicNumber": 112, "atomicMass": "(285)",
+    "category": "transition-metal", "group": 12, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d¹⁰ 7s²",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~14 g/cm³ (est.)",
+    "discoveredBy": "GSI Darmstadt", "discoveryYear": "1996",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Copernicium, named for Nicolaus Copernicus, may be a gas at room temperature — relativistic effects are predicted to make it behave more like a noble gas than a metal, despite being in the zinc group. It would be the heaviest known gas element."
+  },
+  {
+    "id": 113, "symbol": "Nh", "name": "Nihonium", "atomicNumber": 113, "atomicMass": "(286)",
+    "category": "post-transition-metal", "group": 13, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p¹",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~16 g/cm³ (est.)",
+    "discoveredBy": "RIKEN (Japan)", "discoveryYear": "2004",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Nihonium (Nihon = Japan in Japanese) was the first element discovered in Asia. RIKEN scientists spent 9 years bombarding bismuth with zinc ions, creating just 3 confirmed atoms of element 113. It took enormous patience and precision to claim discovery from only 3 events."
+  },
+  {
+    "id": 114, "symbol": "Fl", "name": "Flerovium", "atomicNumber": 114, "atomicMass": "(289)",
+    "category": "post-transition-metal", "group": 14, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p²",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~14 g/cm³ (est.)",
+    "discoveredBy": "JINR / LLNL", "discoveryYear": "1998",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Flerovium is named after the Flerov Laboratory of Nuclear Reactions (in turn named after physicist Georgy Flyorov). It sits below lead on the periodic table but due to relativistic effects may behave more like a noble gas. Experiments suggest its atoms stick to gold surfaces only weakly."
+  },
+  {
+    "id": 115, "symbol": "Mc", "name": "Moscovium", "atomicNumber": 115, "atomicMass": "(290)",
+    "category": "post-transition-metal", "group": 15, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p³",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~13.5 g/cm³ (est.)",
+    "discoveredBy": "JINR / LLNL", "discoveryYear": "2003",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Moscovium, named for Moscow Oblast where JINR is located, briefly became internet-famous because a man named Bob Lazar claimed in 1989 — before its discovery — that alien spacecraft used element 115 as fuel. The actual element has a half-life of milliseconds and definitely doesn't power UFOs."
+  },
+  {
+    "id": 116, "symbol": "Lv", "name": "Livermorium", "atomicNumber": 116, "atomicMass": "(293)",
+    "category": "post-transition-metal", "group": 16, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁴",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~12.9 g/cm³ (est.)",
+    "discoveredBy": "JINR / LLNL", "discoveryYear": "2000",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Livermorium is named after Lawrence Livermore National Laboratory in California, which collaborated with JINR to synthesize it. Only a few atoms have ever been created. It sits below polonium and is predicted to behave similarly, though relativistic effects may alter its chemistry significantly."
+  },
+  {
+    "id": 117, "symbol": "Ts", "name": "Tennessine", "atomicNumber": 117, "atomicMass": "(294)",
+    "category": "halogen", "group": 17, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁵",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~7.17 g/cm³ (est.)",
+    "discoveredBy": "JINR / ORNL / Vanderbilt", "discoveryYear": "2010",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Tennessine required berkelium-249 as a target — a material so rare and difficult to produce that Oak Ridge National Laboratory spent months making enough. Named for Tennessee (home of ORNL and Vanderbilt University), it may be the least reactive member of the halogen group due to relativistic stabilization."
+  },
+  {
+    "id": 118, "symbol": "Og", "name": "Oganesson", "atomicNumber": 118, "atomicMass": "(294)",
+    "category": "noble-gas", "group": 18, "period": 7,
+    "electronConfig": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶",
+    "boilingPoint": "unknown", "meltingPoint": "unknown", "density": "~4.9–5.1 g/cm³ (est.)",
+    "discoveredBy": "JINR / LLNL", "discoveryYear": "2002",
+    "commonUses": "[\"Scientific research only\"]",
+    "funFactSeed": "Oganesson is the heaviest known element and sits in the noble gas group — but it's predicted to be a solid at room temperature and highly reactive, the opposite of noble gas behavior. Named after physicist Yuri Oganessian while he was alive, making him only the second person honored this way. Beyond oganesson, the periodic table runs out of known chemistry."
+  }
+]
